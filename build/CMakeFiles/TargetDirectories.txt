@@ -1,0 +1,3 @@
+/home/youssef/game/build/CMakeFiles/game.dir
+/home/youssef/game/build/CMakeFiles/edit_cache.dir
+/home/youssef/game/build/CMakeFiles/rebuild_cache.dir
